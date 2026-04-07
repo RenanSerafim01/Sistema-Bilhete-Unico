@@ -40,7 +40,7 @@ O sistema roda via console e oferece as seguintes operações:
     git clone https://github.com/RenanSerafim01/Sistema-Bilhete-Unico.git
     ```
 2.  Importe o projeto na sua IDE de preferência (IntelliJ IDEA, Eclipse, VS Code).
-3.  Execute a classe `Main.java` localizada no pacote `exercicio03` (ou no pacote correspondente da sua estrutura).
+3.  Execute a classe `Main.java` localizada no pacote `sistema_bilhete`.
 4.  Interaja com o menu diretamente pelo terminal da IDE.
 
 ---
