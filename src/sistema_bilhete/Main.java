@@ -97,6 +97,8 @@ public class Main {
         if(bilhete != null) {
             if(bilhete.passarNaCatraca()) {
                 System.out.println("Catraca liberada! Boa viagem, " + bilhete.getUsuario().getNome() + ".");
+
+                System.out.printf("Saldo restante: R$ %.2f\n", bilhete.getSaldo());
             } else {
                 System.out.println("Catraca bloqueada: Saldo insuficiente. Saldo atual: R$ " + String.format("%.2f", bilhete.getSaldo()));
             }
